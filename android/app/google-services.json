@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "591730746428",
+    "project_id": "anonymous-confession-26622",
+    "storage_bucket": "anonymous-confession-26622.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:591730746428:android:72ace2e24b30c54a29cf39",
+        "android_client_info": {
+          "package_name": "com.example.anonymousapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA9e-aNJPz_n6CU6az4dfkeR6GLlny4xBI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
